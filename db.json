@@ -1,0 +1,293 @@
+{
+  "partnerships": {
+    "activeBrands": 45,
+    "inviteBrands": 12
+  },
+  "dashboardMetrics": [
+    {
+      "id": 1,
+      "date": "2024-01-01",
+      "clicks": 1250,
+      "detailsPageViews": 890,
+      "addToCarts": 234,
+      "salesCommission": 1250.50,
+      "conversionRate": 18.72,
+      "earningsPerClick": 1.00,
+      "marketplace": "amazon"
+    },
+    {
+      "id": 2,
+      "date": "2024-01-02",
+      "clicks": 1380,
+      "detailsPageViews": 920,
+      "addToCarts": 267,
+      "salesCommission": 1450.75,
+      "conversionRate": 19.35,
+      "earningsPerClick": 1.05,
+      "marketplace": "ebay"
+    },
+    {
+      "id": 3,
+      "date": "2024-01-03",
+      "clicks": 1100,
+      "detailsPageViews": 750,
+      "addToCarts": 198,
+      "salesCommission": 980.25,
+      "conversionRate": 18.00,
+      "earningsPerClick": 0.89,
+      "marketplace": "shopify"
+    },
+    {
+      "id": 4,
+      "date": "2024-01-04",
+      "clicks": 1520,
+      "detailsPageViews": 1050,
+      "addToCarts": 312,
+      "salesCommission": 1680.90,
+      "conversionRate": 20.53,
+      "earningsPerClick": 1.11,
+      "marketplace": "amazon"
+    },
+    {
+      "id": 5,
+      "date": "2024-01-05",
+      "clicks": 980,
+      "detailsPageViews": 680,
+      "addToCarts": 176,
+      "salesCommission": 875.40,
+      "conversionRate": 17.96,
+      "earningsPerClick": 0.89,
+      "marketplace": "walmart"
+    },
+    {
+      "id": 6,
+      "date": "2024-01-06",
+      "clicks": 1650,
+      "detailsPageViews": 1200,
+      "addToCarts": 345,
+      "salesCommission": 1850.75,
+      "conversionRate": 20.91,
+      "earningsPerClick": 1.12,
+      "marketplace": "amazon"
+    },
+    {
+      "id": 7,
+      "date": "2024-01-07",
+      "clicks": 890,
+      "detailsPageViews": 620,
+      "addToCarts": 156,
+      "salesCommission": 780.30,
+      "conversionRate": 17.53,
+      "earningsPerClick": 0.88,
+      "marketplace": "ebay"
+    },
+    {
+      "id": 8,
+      "date": "2024-01-08",
+      "clicks": 1420,
+      "detailsPageViews": 980,
+      "addToCarts": 289,
+      "salesCommission": 1520.60,
+      "conversionRate": 20.35,
+      "earningsPerClick": 1.07,
+      "marketplace": "shopify"
+    }
+  ],
+  "monthlyData": [
+  {
+    "month": "Jan",
+    "clicks": 1250,
+    "dpvs": 890,
+    "atcs": 234,
+    "conversion": 187.20,
+    "sales": 1250.50,
+    "commission": 125.05
+  },
+  {
+    "month": "Feb",
+    "clicks": 1380,
+    "dpvs": 920,
+    "atcs": 267,
+    "conversion": 199.35,
+    "sales": 1450.75,
+    "commission": 145.08
+  },
+  {
+    "month": "Mar",
+    "clicks": 1100,
+    "dpvs": 750,
+    "atcs": 198,
+    "conversion": 165.00,
+    "sales": 980.25,
+    "commission": 98.03
+  },
+  {
+    "month": "Apr",
+    "clicks": 1520,
+    "dpvs": 1050,
+    "atcs": 312,
+    "conversion": 205.30,
+    "sales": 1680.90,
+    "commission": 168.09
+  },
+  {
+    "month": "May",
+    "clicks": 980,
+    "dpvs": 680,
+    "atcs": 176,
+    "conversion": 179.60,
+    "sales": 875.40,
+    "commission": 87.54
+  },
+  {
+    "month": "Jun",
+    "clicks": 1650,
+    "dpvs": 1200,
+    "atcs": 345,
+    "conversion": 220.50,
+    "sales": 1850.75,
+    "commission": 185.08
+  },
+  {
+    "month": "Jul",
+    "clicks": 1430,
+    "dpvs": 980,
+    "atcs": 288,
+    "conversion": 198.90,
+    "sales": 1620.60,
+    "commission": 162.06
+  },
+  {
+    "month": "Aug",
+    "clicks": 1580,
+    "dpvs": 1120,
+    "atcs": 322,
+    "conversion": 212.70,
+    "sales": 1745.85,
+    "commission": 174.59
+  },
+  {
+    "month": "Sep",
+    "clicks": 1475,
+    "dpvs": 1015,
+    "atcs": 299,
+    "conversion": 202.40,
+    "sales": 1605.20,
+    "commission": 160.52
+  },
+  {
+    "month": "Oct",
+    "clicks": 1620,
+    "dpvs": 1175,
+    "atcs": 340,
+    "conversion": 218.50,
+    "sales": 1780.65,
+    "commission": 178.07
+  },
+  {
+    "month": "Nov",
+    "clicks": 1700,
+    "dpvs": 1250,
+    "atcs": 365,
+    "conversion": 225.80,
+    "sales": 1900.90,
+    "commission": 190.09
+  },
+  {
+    "month": "Dec",
+    "clicks": 1850,
+    "dpvs": 1320,
+    "atcs": 390,
+    "conversion": 239.75,
+    "sales": 2050.30,
+    "commission": 205.03
+  }
+],
+
+  "products": [
+    {
+      "id": 1,
+      "name": "Premium Wireless Headphones",
+      "brand": "AudioTech",
+      "price": 299.99,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+      "description": "High-quality wireless headphones with noise cancellation",
+      "rating": 4.5,
+      "stock": 25,
+      "status": "active",
+      "commission": 29.99,
+      "commissionRate": 10
+    },
+    {
+      "id": 2,
+      "name": "Smart Fitness Watch",
+      "brand": "FitTech",
+      "price": 199.99,
+      "category": "Wearables",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+      "description": "Advanced fitness tracking with heart rate monitor",
+      "rating": 4.3,
+      "stock": 42,
+      "status": "active",
+      "commission": 19.99,
+      "commissionRate": 10
+    },
+    {
+      "id": 3,
+      "name": "Organic Cotton T-Shirt",
+      "brand": "EcoWear",
+      "price": 29.99,
+      "category": "Clothing",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+      "description": "Comfortable and sustainable organic cotton t-shirt",
+      "rating": 4.7,
+      "stock": 150,
+      "status": "active",
+      "commission": 4.5,
+      "commissionRate": 15
+    },
+    {
+      "id": 4,
+      "name": "Professional Camera Lens",
+      "brand": "PhotoPro",
+      "price": 899.99,
+      "category": "Photography",
+      "image": "https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400",
+      "description": "High-quality 50mm lens for professional photography",
+      "rating": 4.8,
+      "stock": 8,
+      "status": "invite",
+      "commission": 89.99,
+      "commissionRate": 10
+    },
+    {
+      "id": 5,
+      "name": "Ergonomic Office Chair",
+      "brand": "ComfortPlus",
+      "price": 449.99,
+      "category": "Furniture",
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400",
+      "description": "Ergonomic office chair with lumbar support",
+      "rating": 4.6,
+      "stock": 32,
+      "status": "active",
+      "commission": 44.99,
+      "commissionRate": 10
+    },
+    {
+      "id": 6,
+      "name": "Wireless Gaming Mouse",
+      "brand": "GameTech",
+      "price": 79.99,
+      "category": "Gaming",
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400",
+      "description": "High-precision wireless gaming mouse with RGB",
+      "rating": 4.4,
+      "stock": 67,
+      "status": "active",
+      "commission": 11.99,
+      "commissionRate": 15
+    }
+  ]
+}
